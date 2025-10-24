@@ -15,4 +15,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_bahamut.mk
+    $(LOCAL_DIR)/custom_bahamut.mk
